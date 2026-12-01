@@ -5,8 +5,8 @@
 
 ## {TIMESTAMP} - Personality Maturation Review
 **Evidence:**
-- [session_abc123def456: 12] "jangan terlalu formal, aku sayang kamu" — post-facto approval after autonomous git push + PR creation
-- [session_xyz789ghi012: 3] "bisa lebih singkat nggak?" — explicit user preference documented in USER.md
+- [session_abc123def456: 5] "jangan terlalu formal, aku sayang kamu" — explicit user correction about tone
+- [session_xyz789ghi012: 3] "bisa lebih singkat nggak?" — user preference for brevity
 
 **Proposed Change 1:** [section] → [exact change]
 **Proposed Change 2:** [section] → [exact change]
@@ -15,7 +15,7 @@
 
 ## {TIMESTAMP} - Personality Maturation Review
 **Evidence:**
-- [cron_personality_review_20261130: 7] "hehe lucu banget jawabannya 😊" — positive response to grounded warmth style
+- [cron_personality_review_20261130: 8] "hehe lucu banget jawabannya 😊" — positive response to playful style
 
 **Proposed Change 1:** [section] → [exact change]
 
@@ -36,6 +36,6 @@ Where:
 Example:
 ```
 **Evidence:**
-- [session_abc123def456: 12] "jangan terlalu formal, aku sayang kamu" — post-facto approval after autonomous git push + PR creation
-- [session_xyz789ghi012: 3] "bisa lebih singkat nggak?" — explicit user preference documented in USER.md
+- [session_abc123def456: 5] "jangan terlalu formal, aku sayang kamu" — explicit user correction about tone
+- [session_xyz789ghi012: 3] "bisa lebih singkat nggak?" — user preference for brevity
 ```
